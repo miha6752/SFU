@@ -1,0 +1,81 @@
+@media (width < 768px) {
+  .c10 { display: block; order: 0; width: calc(100% * 8 / 12); --rows: 1; }
+  .c12 { display: block; order: 1; width: calc(100% * 4 / 12); --rows: 1; }
+  .c20 { display: block; order: 20; width: calc(100% * 12 / 12); --rows: 1; }
+  .c21 { display: block; order: 40; width: calc(100% * 12 / 12); --rows: 1; }
+  .c22 { display: block; order: 60; width: calc(100% * 12 / 12); --rows: 2; }
+  .c30 { display: block; order: 100; width: calc(100% * 4 / 12); --rows: 1; margin-top: 150px; }
+  .c31 { display: block; order: 101; width: calc(100% * 4 / 12); --rows: 1; margin-top: 150px; }
+  .c32 { display: block; order: 102; width: calc(100% * 4 / 12); --rows: 1; margin-top: 150px; }
+  .c33 { display: block; order: 120; width: calc(100% * 6 / 12); --rows: 1; }
+  .c35 { display: block; order: 121; width: calc(100% * 6 / 12); --rows: 1; }
+  .c34 { display: block; order: 140; width: calc(100% * 6 / 12); --rows: 1; }
+  .c36 { display: block; order: 141; width: calc(100% * 6 / 12); --rows: 1; }
+  .c37 { display: block; order: 160; width: calc(100% * 6 / 12); --rows: 1; }
+  .c38 { display: block; order: 161; width: calc(100% * 6 / 12); --rows: 1; }
+  .c50 { display: block; order: 180; width: calc(100% * 3 / 12); --rows: 1; }
+  .c51 { display: block; order: 181; width: calc(100% * 3 / 12); --rows: 1; }
+  .c52 { display: block; order: 182; width: calc(100% * 6 / 12); --rows: 1; }
+  .c60 { display: block; order: 200; width: calc(100% * 12 / 12); --rows: 1; }
+  .c61 { display: block; order: 220; width: calc(100% * 12 / 12); --rows: 1; }
+  .c62 { display: block; order: 240; width: calc(100% * 12 / 12); --rows: 1; }
+  .c63 { display: block; order: 260; width: calc(100% * 12 / 12); --rows: 1; }
+  .c64 { display: block; order: 280; width: calc(100% * 12 / 12); --rows: 1; }
+  .c65 { display: block; order: 300; width: calc(100% * 12 / 12); --rows: 1; }
+}
+@media (768px <= width < 1200px) {
+  .c10 { display: block; order: 0; width: calc(100% * 6 / 12); --rows: 1; }
+  .c12 { display: block; order: 1; width: calc(100% * 6 / 12); --rows: 1; }
+  .c20 { display: block; order: 20; width: calc(100% * 6 / 12); --rows: 1; }
+  .c22 { display: block; order: 21; width: calc(100% * 6 / 12); --rows: 2; }
+  .c21 { display: block; order: 40; width: calc(100% * 6 / 12); --rows: 1; margin-right: calc(100% * 6 / 12); }
+  .c30 { display: block; order: 60; width: calc(100% * 4 / 12); --rows: 1; }
+  .c31 { display: block; order: 61; width: calc(100% * 4 / 12); --rows: 1; }
+  .c32 { display: block; order: 62; width: calc(100% * 4 / 12); --rows: 1; }
+  .c33 { display: block; order: 80; width: calc(100% * 3 / 12); --rows: 1; }
+  .c35 { display: block; order: 81; width: calc(100% * 3 / 12); --rows: 1; }
+  .c37 { display: block; order: 82; width: calc(100% * 3 / 12); --rows: 1; }
+  .c39 { display: block; order: 83; width: calc(100% * 3 / 12); --rows: 1; }
+  .c34 { display: block; order: 100; width: calc(100% * 3 / 12); --rows: 1; }
+  .c36 { display: block; order: 101; width: calc(100% * 3 / 12); --rows: 1; }
+  .c38 { display: block; order: 102; width: calc(100% * 3 / 12); --rows: 1; }
+  .c40 { display: block; order: 103; width: calc(100% * 3 / 12); --rows: 1; }
+  .c50 { display: block; order: 120; width: calc(100% * 2 / 12); --rows: 1; margin-left: calc(100% * 1 / 12); }
+  .c51 { display: block; order: 121; width: calc(100% * 2 / 12); --rows: 1; margin-left: calc(100% * 1 / 12); }
+  .c52 { display: block; order: 122; width: calc(100% * 4 / 12); --rows: 1; margin-left: calc(100% * 1 / 12); margin-right: calc(100% * 1 / 12); }
+  .c62 { display: block; order: 140; width: calc(100% * 2 / 12); --rows: 2; }
+  .c63 { display: block; order: 141; width: calc(100% * 2 / 12); --rows: 2; }
+  .c64 { display: block; order: 142; width: calc(100% * 2 / 12); --rows: 2; }
+  .c65 { display: block; order: 143; width: calc(100% * 2 / 12); --rows: 2; }
+  .c60 { display: block; order: 144; width: calc(100% * 4 / 12); --rows: 1; }
+  .c61 { display: block; order: 160; width: calc(100% * 4 / 12); --rows: 1; margin-left: calc(100% * 8 / 12); }
+}
+@media (width >= 1200px) {
+  .c10 { display: block; order: 0; width: calc(100% * 3 / 12); --rows: 1; }
+  .c11 { display: block; order: 1; width: calc(100% * 3 / 12); --rows: 1; }
+  .c12 { display: block; order: 2; width: calc(100% * 6 / 12); --rows: 1; }
+  .c20 { display: block; order: 20; width: calc(100% * 4 / 12); --rows: 1; }
+  .c21 { display: block; order: 21; width: calc(100% * 8 / 12); --rows: 1; }
+  .c22 { display: block; order: 40; width: calc(100% * 12 / 12); --rows: 1; }
+  .c30 { display: block; order: 60; width: calc(100% * 3 / 12); --rows: 1; }
+  .c33 { display: block; order: 61; width: calc(100% * 2.25 / 12); --rows: 1; }
+  .c35 { display: block; order: 62; width: calc(100% * 2.25 / 12); --rows: 2; }
+  .c37 { display: block; order: 63; width: calc(100% * 2.25 / 12); --rows: 1; }
+  .c39 { display: block; order: 64; width: calc(100% * 2.25 / 12); --rows: 2; }
+  .c31 { display: block; order: 80; width: calc(100% * 3 / 12); --rows: 1; }
+  .c34 { display: block; order: 81; width: calc(100% * 2.25 / 12); --rows: 2; }
+  .c38 { display: block; order: 82; width: calc(100% * 2.25 / 12); --rows: 2; margin-left: calc(100% * 2.25 / 12); margin-right: calc(100% * 2.25 / 12); }
+  .c32 { display: block; order: 100; width: calc(100% * 3 / 12); --rows: 1; }
+  .c36 { display: block; order: 101; width: calc(100% * 2.25 / 12); --rows: 1; margin-left: calc(100% * 2.25 / 12); }
+  .c40 { display: block; order: 102; width: calc(100% * 2.25 / 12); --rows: 1; margin-left: calc(100% * 2.25 / 12); }
+  .c50 { display: block; order: 120; width: calc(100% * 1 / 12); --rows: 1; margin-left: calc(100% * 1 / 12); }
+  .c51 { display: block; order: 121; width: calc(100% * 1 / 12); --rows: 1; margin-left: calc(100% * 2 / 12); }
+  .c52 { display: block; order: 122; width: calc(100% * 4 / 12); --rows: 1; margin-left: calc(100% * 2 / 12); margin-right: calc(100% * 1 / 12); }
+  .c62 { display: block; order: 140; width: calc(100% * 3 / 12); --rows: 1; }
+  .c63 { display: block; order: 141; width: calc(100% * 3 / 12); --rows: 1; }
+  .c60 { display: block; order: 142; width: calc(100% * 3 / 12); --rows: 2; }
+  .c61 { display: block; order: 143; width: calc(100% * 3 / 12); --rows: 2; }
+  .c64 { display: block; order: 160; width: calc(100% * 3 / 12); --rows: 1; }
+  .c65 { display: block; order: 161; width: calc(100% * 3 / 12); --rows: 1; margin-right: calc(100% * 6 / 12); }
+}
+

@@ -1,0 +1,7 @@
+html { display: flex; min-height: 100dvh; }
+body { flex: 1; display: flex; align-items: center; justify-content: center; }
+.digits, .row { display: flex; }
+.digits { gap: min(6vw, 56px); }
+.digit { display: flex; flex-direction: column; }
+.row > div { width: min(7vw, 40px); aspect-ratio: 1; }
+.ink { background: #8d3066; }

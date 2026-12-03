@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: black; font: 1rem Arial, sans-serif; }
+.layout { display: flex; flex-flow: row wrap; align-content: flex-start; }
+.cell { display: none; height: 150px; padding: 15px; }
+.cell span { display: flex; align-items: center; justify-content: center; height: calc(var(--rows) * 150px - 30px); background: var(--color); color: white; font-size: clamp(9px, 1.6vw, 16px); }

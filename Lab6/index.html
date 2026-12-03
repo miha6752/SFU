@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявление о регистрации брака</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<main><h1>Заявление о регистрации брака</h1><form id="application" method="post"><fieldset><legend>Заявители</legend><div class="field"><label for="first">ФИО первого заявителя</label><input id="first" name="first" type="text" placeholder="ФИО первого заявителя" maxlength="120" required><small id="first-error" role="alert"></small></div><div class="field"><label for="second">ФИО второго заявителя</label><input id="second" name="second" type="text" placeholder="ФИО второго заявителя" maxlength="120" required><small id="second-error" role="alert"></small></div></fieldset><fieldset><legend>Регистрация</legend><div class="field"><label for="day">Желаемая дата</label><input id="day" name="day" type="date"  required><small id="day-error" role="alert"></small></div>
+<div class="field"><label for="office">Место регистрации</label><select name="office" id="office" required><option value="">Выберите отдел</option><option>Центральный отдел</option><option>Советский отдел</option></select><small id="office-error" role="alert"></small></div></fieldset><fieldset><legend>Контактные данные</legend><div class="field"><label for="email">Электронная почта</label><input id="email" name="email" type="email" placeholder="Электронная почта" maxlength="254" required><small id="email-error" role="alert"></small></div><div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="Телефон" maxlength="24" required><small id="phone-error" role="alert"></small></div>
+<div class="field"><label for="note">Пожелания (по желанию)</label><textarea id="note" name="note" maxlength="400" rows="3"></textarea><small id="note-error" role="alert"></small></div></fieldset><label for="consent"><input type="checkbox" name="consent" id="consent" required> Подтверждаю введённые данные</label><small id="consent-error" role="alert"></small><p><button type="submit">Подать заявление</button></p></form><section id="result" aria-live="polite"></section></main>
+</body>
+</html>

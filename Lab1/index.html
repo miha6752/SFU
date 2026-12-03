@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruby — история и примеры</title>
+<link rel="stylesheet" href="assets/normalize.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="top"><header><h1>Ruby</h1><p>Язык, в котором даже целое число может принимать сообщения.</p></header>
+<nav aria-label="Содержание"><h2>Содержание</h2><ol><li><a href="#history">История создания</a></li><li><a href="#overview">Краткий обзор языка</a></li><li><a href="#examples">Примеры кода</a></li></ol></nav>
+<article><section id="history"><h2>История создания</h2><figure class="left"><img src="assets/gem.svg" alt="Рубин с огранкой"><figcaption>Символ языка</figcaption></figure>
+<p>Японский программист <strong>Юкихиро Мацумото</strong> начал работу над Ruby в 1993 году. Он хотел соединить объектную модель Smalltalk с удобством языков сценариев. Первая публичная версия вышла в <time datetime="1995-12">декабре 1995 года</time>.</p>
+<p>Со временем вокруг языка выросла экосистема библиотек. Пакеты называют <em>gem</em>. Фреймворк Ruby on Rails сделал язык известным среди разработчиков веб-приложений.</p></section>
+<section id="overview"><h2>Краткий обзор языка</h2><figure class="right"><img src="assets/range.svg" alt="Диапазон от одного до трёх"><figcaption>Диапазон 1..3</figcaption></figure>
+<p>В Ruby переменная связывается с объектом. Тип принадлежит объекту, поэтому при объявлении переменной достаточно присвоить значение. Выражение <code>3.times</code> вызывает метод целого числа.</p>
+<ul><li>Массив хранит упорядоченные элементы.</li><li>Хеш связывает ключ со значением.</li></ul>
+<ul class="gems"><li>Блок передаёт фрагмент вычисления методу.</li><li>Итератор вызывает блок для элементов коллекции.</li></ul>
+<table><caption>Три способа представить данные</caption><thead><tr><th scope="col">Класс</th><th scope="col">Литерал</th><th scope="col">Назначение</th></tr></thead><tbody><tr><th scope="row">Integer</th><td><code>7</code></td><td>Счётчик</td></tr><tr><th scope="row">String</th><td><code>"Ruby"</code></td><td>Текст</td></tr><tr><th scope="row">Array</th><td><code>[2, 4]</code></td><td>Коллекция</td></tr></tbody><tfoot><tr><td colspan="3">Метод class возвращает класс объекта.</td></tr></tfoot></table></section>
+<section id="examples"><h2>Примеры кода</h2><figure class="center"><img src="assets/map.svg" alt="Метод map возводит 2 и 3 в квадрат и возвращает 4 и 9"><figcaption>Преобразование массива</figcaption></figure>
+<pre><code>numbers = [<span class="num">2</span>, <span class="num">3</span>]
+squares = numbers.map { |n| n * n }
+puts squares.join(<span class="str">", "</span>)</code></pre><p>Вывод программы — <samp>4, 9</samp>. Исходный массив сохраняет прежние значения.</p>
+<pre><code><span class="kw">def</span> greet(name)
+  <span class="str">"Привет, #{name}!"</span>
+<span class="kw">end</span>
+puts greet(<span class="str">"мир"</span>)</code></pre>
+<p>Сохраните пример в <code>hello.rb</code>, введите <kbd>ruby hello.rb</kbd> и нажмите <kbd>Enter</kbd>.</p></section></article>
+<footer><h2>Использовано в статье</h2><p>Теги (38) — a, article, body, caption, code, em, figcaption, figure, footer, h1, h2, head, header, html, img, kbd, li, link, main, meta, nav, ol, p, pre, samp, section, span, strong, table, tbody, td, tfoot, th, thead, time, title, tr, ul.</p><p>CSS-свойства авторской таблицы стилей (44) — background, background-color, border, border-bottom, border-collapse, border-radius, border-top, box-sizing, caption-side, clear, color, display, flex-wrap, float, font, font-family, font-size, font-style, font-weight, gap, height, letter-spacing, line-height, list-style-image, margin, margin-inline, margin-left, margin-right, margin-top, max-width, outline, outline-offset, overflow-wrap, overflow-x, padding, padding-bottom, padding-left, scroll-margin-top, tab-size, text-align, text-decoration-thickness, text-underline-offset, vertical-align, width.</p><p><a href="https://www.ruby-lang.org/ru/about/">О языке Ruby</a> · <a href="#top">К содержанию</a></p></footer></main>
+</body>
+</html>

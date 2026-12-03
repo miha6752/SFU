@@ -1,0 +1,14 @@
+{
+  "name": "lab8-react",
+  "private": true,
+  "scripts": {
+    "build": "esbuild js/main.jsx --bundle --minify --legal-comments=linked --outfile=dist/app.js"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
